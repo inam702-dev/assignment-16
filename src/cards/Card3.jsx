@@ -30,6 +30,8 @@ const Card3 = () => {
           <p>loading</p>
         ) : (
           <Card
+            key={data.id}
+            id={data.id}
             title={data.title}
             description={data.body}
             link="/card3"

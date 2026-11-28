@@ -7,7 +7,7 @@ import Card6 from "../cards/Card6";
 
 const Home = () => {
   return (
-    <div className="lg:pt-32  h-500 sm:h-540 lg:h-500">
+    <div className="lg:pt-32  h-520 sm:h-540 lg:h-500">
       <div className="flex lg:flex-row flex-col justify-center mb-20 sm:mb-28 lg:mb-0 lg:gap-40 lg:items-end lg:h-140 ">
         <Card1 /> <Card2 />
       </div>
